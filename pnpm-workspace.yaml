@@ -4,3 +4,6 @@ allowBuilds:
   '@swc/core': false
   lmdb: false
   msgpackr-extract: false
+
+# Only install versions released at least 7 days ago (in minutes).
+minimumReleaseAge: 10080

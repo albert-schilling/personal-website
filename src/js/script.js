@@ -31,9 +31,9 @@ if ('IntersectionObserver' in window) {
   }
 }
 
-// Full-screen viewer for the Bardery screenshots
+// Full-screen viewer for the project screenshots; skips hidden sections
 const lightbox = document.querySelector('.lightbox')
-const screens = [...document.querySelectorAll('.screens__item')]
+const screens = [...document.querySelectorAll('.screens__item')].filter((item) => !item.closest('[hidden]'))
 if (lightbox && screens.length) {
   const frame = lightbox.querySelector('.lightbox__frame')
   const image = lightbox.querySelector('.lightbox__image')

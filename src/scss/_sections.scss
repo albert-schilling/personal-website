@@ -234,6 +234,12 @@
   margin-bottom: 40px;
 }
 
+.project__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 .project__claim {
   max-width: 34em;
   margin: 0;
@@ -307,6 +313,11 @@
   }
 }
 
+// Screenshots with a wider phone ratio, shown uncropped
+.screens--wide .screens__item img {
+  aspect-ratio: 404 / 827;
+}
+
 .screens__open {
   display: block;
   width: 100%;
@@ -315,14 +326,14 @@
   border-radius: 18px;
   background: none;
   cursor: zoom-in;
+}
 
-  figcaption {
-    margin-top: 12px;
-    color: #5b3a1a;
-    font-size: 0.875rem;
-    font-weight: 500;
-    line-height: 1.35;
-  }
+.screens__item figcaption {
+  margin-top: 16px;
+  color: #5b3a1a;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.35;
 }
 
 // Full-screen screenshot viewer
@@ -866,4 +877,9 @@
     width: 100%;
     height: auto;
   }
+}
+
+.project__note {
+  margin: -12px 0 24px;
+  color: var(--muted);
 }
